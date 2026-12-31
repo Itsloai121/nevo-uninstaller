@@ -1,0 +1,68 @@
+[package]
+name = "nevo-engine"
+version = "1.0.0"
+edition = "2024"
+description = "The working part of NEVO Uninstaller: finds programs and leftovers, and removes them with a backup"
+publish = false
+
+[[bin]]
+name = "nevo-engine"
+path = "src/main.rs"
+
+# Only for the tests: a pretend program with a window and an uninstaller. It isn't part of the finished app.
+[[bin]]
+name = "nevo-fake"
+path = "src/bin/fake.rs"
+
+[dependencies]
+base64 = "0.22"
+getrandom = "0.3"
+png = "0.18"
+rusqlite = { version = "0.43", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+winreg = "0.56"
+
+[dependencies.windows]
+version = "0.62.2"
+features = [
+  "ApplicationModel",
+  "Foundation",
+  "Foundation_Collections",
+  "Management_Deployment",
+  "Storage",
+  "System",
+  "Win32_Foundation",
+  "Win32_Graphics_Dwm",
+  "Win32_Graphics_Gdi",
+  "Win32_Security",
+  "Win32_Security_Authorization",
+  "Win32_Storage_FileSystem",
+  "Win32_System_Com",
+  "Win32_System_DataExchange",
+  "Win32_System_IO",
+  "Win32_System_JobObjects", "Win32_System_Memory",
+  "Win32_System_LibraryLoader",
+  "Win32_System_Pipes",
+  "Win32_System_ProcessStatus",
+  "Win32_System_Registry",
+  "Win32_System_Restore",
+  "Win32_System_RestartManager",
+  "Win32_System_SystemInformation",
+  "Win32_System_Threading",
+  "Win32_System_Diagnostics_ToolHelp",
+  "Win32_System_Environment",
+  "Win32_UI_Controls",
+  "Win32_UI_HiDpi",
+  "Win32_UI_Input_KeyboardAndMouse",
+  "Win32_UI_Shell",
+  "Win32_UI_Shell_Common",
+  "Win32_UI_WindowsAndMessaging",
+]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
+panic = "unwind"

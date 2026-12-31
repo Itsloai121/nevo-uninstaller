@@ -1,0 +1,11 @@
+# build output
+/engine/target/
+/build/
+/NEVO Uninstaller/
+*.spec
+__pycache__/
+
+# tools and test leftovers
+/.venv/
+/.pip-cache/
+/.test-area/

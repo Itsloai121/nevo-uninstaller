@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="First the program's own uninstaller runs, then NEVO lists what it left behind, then everything deleted waits in a backup for 30 days">
+  <!-- Drawn explainer: one idea, three moments, at most 5 words per line. Use the banner's five colours. Add or remove panels as the idea needs. -->
+  <style>
+    svg { --card: #2A1A10; --panel: #402A1B; --accent: #F2B26B; --second: #A9D08E; --soft: #DCC8B4; }
+    .card { fill: var(--card); } .panel { fill: var(--panel); } .accent { fill: var(--accent); } .second { fill: var(--second); }
+    .soft { fill: var(--soft); } .soft-line { stroke: var(--soft); } .accent-line { stroke: var(--accent); } .second-line { stroke: var(--second); }
+    text { font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; text-anchor: middle; }
+    .title { font-size: 28px; font-weight: 700; fill: #F4F7F6; } .small { font-size: 23px; fill: var(--soft); }
+    .flow { stroke-dasharray: 10 12; animation: flow 1.6s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -44; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect class="card" width="1200" height="420" rx="20"/>
+  <g class="panel"><rect x="40" y="40" width="320" height="340" rx="14"/><rect x="440" y="40" width="320" height="340" rx="14"/><rect x="840" y="40" width="320" height="340" rx="14"/></g>
+  <g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" class="second-line">
+    <path class="flow" d="M370 150 H410"/><path d="M414 140 L426 150 L414 160"/>
+    <path class="flow" d="M770 150 H810"/><path d="M814 140 L826 150 L814 160"/>
+  </g>
+  <!-- Draw each moment inside its panel, y 70-250 -->
+  <g id="moment-1"><rect class="accent" x="150" y="90" width="100" height="100" rx="24"/><path class="card" d="M176 164 V116 H189 L211 145 V116 H224 V164 H211 L189 135 V164 Z"/><rect class="card" x="130" y="206" width="140" height="16" rx="8"/><rect class="second" x="130" y="206" width="96" height="16" rx="8"/></g>
+  <g id="moment-2"><rect class="card" x="486" y="82" width="228" height="42" rx="11"/><rect class="accent" x="498" y="92" width="22" height="22" rx="6"/><path d="M503 103 l5 5 l8 -10" fill="none" stroke="#2A1A10" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><rect class="soft" x="534" y="91" width="150" height="8" rx="4"/><rect class="second" opacity=".75" x="534" y="107" width="96" height="7" rx="3"/><rect class="card" x="486" y="134" width="228" height="42" rx="11"/><rect class="accent" x="498" y="144" width="22" height="22" rx="6"/><path d="M503 155 l5 5 l8 -10" fill="none" stroke="#2A1A10" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><rect class="soft" x="534" y="143" width="120" height="8" rx="4"/><rect class="second" opacity=".75" x="534" y="159" width="130" height="7" rx="3"/><rect class="card" x="486" y="186" width="228" height="42" rx="11"/><rect class="panel" x="498" y="196" width="22" height="22" rx="6"/><rect class="soft" x="534" y="195" width="164" height="8" rx="4"/><rect class="second" opacity=".75" x="534" y="211" width="76" height="7" rx="3"/></g>
+  <g id="moment-3"><g fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" class="second-line"><path d="M932 130 H1068 M944 130 V214 Q944 228 958 228 H1042 Q1056 228 1056 214 V130 M932 130 V102 Q932 92 942 92 H1058 Q1068 92 1068 102 V130"/><path class="accent-line" d="M976 178 H1012 Q1028 178 1028 192 Q1028 206 1012 206 H990 M986 166 L974 178 L986 190"/></g></g>
+  <text class="title" x="200" y="300">Uninstall</text><text class="small" x="200" y="338">Its own uninstaller runs</text>
+  <text class="title" x="600" y="300">Leftovers</text><text class="small" x="600" y="338">Each one with a reason</text>
+  <text class="title" x="1000" y="300">Way back</text><text class="small" x="1000" y="338">Undo works for 30 days</text>
+</svg>

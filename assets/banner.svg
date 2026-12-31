@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="NEVO Uninstaller">
+  <!-- Family look: keep the layout. Change the five colours and redraw the motif for each project. -->
+  <style>
+    svg { --card: #2A1A10; --dots: #402A1B; --accent: #F2B26B; --second: #A9D08E; --soft: #DCC8B4; }
+    .card { fill: var(--card); } .accent { fill: var(--accent); } .second { fill: var(--second); }
+    .accent-line { stroke: var(--accent); } .soft { fill: var(--soft); } .second-line { stroke: var(--second); } .card-line { stroke: var(--card); }
+    .name { font: 700 76px "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; fill: #F4F7F6; letter-spacing: -2px; }
+    .tag { font: 400 27px "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; fill: var(--soft); }
+    .flow { stroke-dasharray: 10 12; animation: flow 1.6s linear infinite; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 3.2s ease-in-out infinite; }
+    .float { animation: float 6s ease-in-out infinite; }
+    .glow { animation: glow 9s ease-in-out infinite; }
+    .draw { stroke-dasharray: 100; animation: draw 6.4s ease-in-out infinite; }
+    @keyframes flow { to { stroke-dashoffset: -44; } }
+    @keyframes pulse { 50% { transform: scale(1.05); } }
+    @keyframes float { 50% { transform: translateY(-7px); } }
+    @keyframes glow { 50% { transform: translate(-60px, 24px); } }
+    @keyframes draw { 0%, 70% { stroke-dashoffset: 0; } 76% { stroke-dashoffset: 100; } 92%, 100% { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .draw { stroke-dasharray: none; } }
+  </style>
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="var(--dots)"/></pattern>
+    <radialGradient id="light"><stop offset="0" stop-color="var(--second)" stop-opacity=".3"/><stop offset="1" stop-color="var(--second)" stop-opacity="0"/></radialGradient>
+    <clipPath id="edge"><rect width="1200" height="320" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect class="card" width="1200" height="320"/>
+    <circle class="glow" cx="1000" cy="150" r="300" fill="url(#light)"/>
+    <rect x="800" width="400" height="320" fill="url(#dots)"/>
+  </g>
+  <text class="name" x="70" y="164">NEVO Uninstaller</text>
+  <text class="tag" x="74" y="216">Removes programs completely, with a way back.</text>
+  <!-- Motif: a simple moving picture of what THIS project does. Keep it inside x 830-1140, y 50-270. -->
+  <g id="motif" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path class="second-line flow" d="M1068 226 V250 Q1068 262 1056 262 H908 Q896 262 896 250 V214"/><path class="second-line" d="M884 226 L896 212 L908 226"/>
+    <g stroke="none">
+      <rect class="accent" x="846" y="96" width="100" height="100" rx="24"/>
+      <path class="card" d="M872 170 V122 H885 L907 151 V122 H920 V170 H907 L885 141 V170 Z"/>
+      <g class="float"><rect class="accent" x="956" y="100" width="17" height="17" rx="5"/><rect class="soft" x="980" y="122" width="12" height="12" rx="4"/><rect class="accent" x="962" y="138" width="12" height="12" rx="4"/><rect class="soft" x="986" y="92" width="9" height="9" rx="3"/><rect class="accent" x="1002" y="106" width="9" height="9" rx="3"/><rect class="accent" x="984" y="152" width="8" height="8" rx="3"/></g>
+    </g>
+    <path class="second-line" d="M1022 136 H1114 M1030 136 V200 Q1030 212 1042 212 H1094 Q1106 212 1106 200 V136 M1022 136 V112 Q1022 104 1030 104 H1106 Q1114 104 1114 112 V136"/><path class="second-line draw" pathLength="100" d="M1056 160 H1080"/>
+  </g>
+</svg>
